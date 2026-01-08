@@ -2,14 +2,13 @@
 $servername = "localhost";
 $username = "root";
 $password = "";
-$dbname = "ARDstudio";
+$dbname = "ardstudio";
 
 // Create connection
-$conn = new mysqli($servername, $username, $password, $dbname);
+$koneksi = new mysqli($servername, $username, $password, $dbname);
 
 // Check connection
-if ($conn->connect_error) {
-    die("Connection failed: " . $conn->connect_error);
+if ($koneksi->connect_error) {
+    die("Koneksi Gagal: " . $koneksi->connect_error);
 }
-echo "Connected successfully";
 ?>

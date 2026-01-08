@@ -169,7 +169,7 @@ body {
 
 /* About Section */
 .about,
-.assessment,
+.admin,
 .contact {
   padding: 8rem 7% 1.4rem;
   min-height: 100vh;
@@ -179,7 +179,7 @@ body {
 }
 
 .about h2,
-.assessment h2,
+.admin h2,
 .contact h2 {
   text-align: center;
   font-size: 2.6rem;
@@ -187,13 +187,13 @@ body {
 }
 
 .about h2 span,
-.assessment h2 span,
+.admin h2 span,
 .contact h2 span {
   color: var(--primary);
 }
 
 .about h3 span,
-.assessment h3 span,
+.admin h3 span,
 .contact h3 span {
   color: var(--primary);
 }
@@ -231,39 +231,15 @@ body {
 }
 
 /* Menu Section */
-.assessment h2,
 .contact h2 {
   margin-bottom: 1rem;
 }
-.assessment p,
 .contact p {
   text-align: center;
   max-width: 30rem;
   margin: auto;
   font-weight: 400;
   line-height: 1.6;
-}
-
-.assessment-content {
-  text-align: center;
-  margin-top: 5rem;
-}
-
-.assessment-content .btn {
-  display: inline-block;
-  padding: 1.5rem 3rem;
-  font-size: 1.8rem;
-  background-color: var(--accent1);
-  color: #fff;
-  border-radius: 1rem;
-  cursor: pointer;
-  transition: all 0.3s ease;
-}
-
-.assessment-content .btn:hover {
-  background-color: #e66a4e;
-  transform: translateY(-3px);
-  box-shadow: 0 6px 20px rgba(255, 151, 112, 0.4);
 }
 
 /* Button Styles */
@@ -283,6 +259,46 @@ body {
 
 .btn:hover {
   background-color: #0056b3;
+}
+
+/* Katalog Section */
+.katalog h2 {
+  text-align: center;
+  color: var(--primary);
+}
+
+.gear-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 2rem 0;
+  background-color: #222;
+  color: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.gear-table th,
+.gear-table td {
+  padding: 1rem;
+  text-align: left;
+  border-bottom: 1px solid #444;
+}
+
+.gear-table th {
+  background-color: #fff;
+  color: #000;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+}
+
+.gear-table tbody tr:hover {
+  background-color: #333;
+}
+
+.gear-table tbody tr:last-child td {
+  border-bottom: none;
 }
 
 /* Contact Section */
@@ -326,144 +342,6 @@ body {
   color: #fff;
   background-color: var(--primary);
   cursor: pointer;
-}
-
-/* Footer */
-footer {
-  background-color: var(--accent1);
-  text-align: center;
-  padding: 1rem 0 3rem;
-  margin-top: 3rem;
-}
-
-footer .socials {
-  padding: 1rem 0;
-}
-
-footer .socials a {
-  color: #fff;
-  margin: 1rem;
-}
-
-footer .socials a:hover,
-footer .links a:hover {
-  color: var(--bg);
-}
-
-footer .links {
-  margin-bottom: 1.4rem;
-}
-
-footer .links a {
-  color: #fff;
-  padding: 0.7rem 1rem;
-}
-
-footer .credit {
-  font-size: 0.8rem;
-}
-
-footer .credit a {
-  color: var(--bg);
-  font-weight: 700;
-}
-
-/* Assessment Form Styles */
-.form-group {
-  margin-bottom: 1rem;
-}
-
-.form-group label {
-  display: block;
-  margin-bottom: 0.5rem;
-  font-weight: 600;
-  color: #333;
-}
-
-.form-group input {
-  width: 100%;
-  padding: 0.75rem;
-  border: 1px solid #ddd;
-  border-radius: 4px;
-  font-size: 1rem;
-}
-
-.form-group input:focus {
-  outline: none;
-  border-color: var(--primary);
-}
-
-.gejala-section {
-  margin: 1.5rem 0;
-}
-
-.gejala-section h3 {
-  margin-bottom: 0.5rem;
-  color: #333;
-}
-
-.gejala-section p {
-  margin-bottom: 1rem;
-  color: #666;
-  font-size: 0.9rem;
-}
-
-.gejala-list {
-  max-height: 400px;
-  overflow-y: auto;
-  border: 1px solid #ddd;
-  border-radius: 4px;
-  padding: 1rem;
-  background-color: #f9f9f9;
-}
-
-.gejala-item {
-  margin-bottom: 1.5rem;
-  padding: 1rem;
-  background-color: white;
-  border-radius: 4px;
-  border: 1px solid #eee;
-}
-
-.gejala-item h4 {
-  margin: 0 0 0.5rem 0;
-  color: #333;
-  font-size: 1rem;
-}
-
-.gejala-checkbox {
-  margin-bottom: 0.5rem;
-}
-
-.gejala-checkbox input[type="checkbox"] {
-  margin-right: 0.5rem;
-}
-
-.cf-options {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-  margin-top: 0.5rem;
-}
-
-.cf-option {
-  display: flex;
-  align-items: center;
-}
-
-.cf-option input[type="radio"] {
-  margin-right: 0.25rem;
-}
-
-.cf-option label {
-  font-size: 0.85rem;
-  color: #555;
-  cursor: pointer;
-}
-
-.cf-option input[type="radio"]:checked + label {
-  color: var(--primary);
-  font-weight: 600;
 }
 
 /* Modal Box */
@@ -575,137 +453,5 @@ footer .credit a {
   .login-error {
     font-size: 1.3rem;
     padding: 0.9rem;
-  }
-}
-
-/* Tablet */
-@media (max-width: 758px) {
-  html {
-    font-size: 62.5%;
-  }
-
-  #hamburger-menu {
-    display: inline-block;
-  }
-
-  .navbar .navbar-nav {
-    position: absolute;
-    top: 100%;
-    right: -100%;
-    background-color: #fff;
-    width: 30rem;
-    height: 100vh;
-    transition: 0.3s;
-  }
-
-  .navbar .navbar-nav.active {
-    right: 0;
-  }
-
-  .navbar .navbar-nav a {
-    color: var(--bg);
-    display: block;
-    margin: 1.5rem;
-    padding: 0.5rem;
-    font-size: 2rem;
-  }
-
-  .navbar .navbar-nav a::after {
-    transform-origin: 0 0;
-  }
-
-  .navbar .navbar-nav a:hover::after {
-    transform: scaleX(0.2);
-  }
-
-  .navbar .search-form {
-    width: 90%;
-    right: 2rem;
-  }
-
-  .about .row {
-    flex-wrap: wrap;
-  }
-
-  .about .row .about-img img {
-    height: 24rem;
-    object-fit: cover;
-    object-position: center;
-  }
-
-  .about .row .content {
-    padding: 0;
-  }
-
-  .about .row .content h3 {
-    margin-top: 1rem;
-    font-size: 2rem;
-  }
-
-  .about .row .content p {
-    font-size: 1.6rem;
-  }
-
-  .assessment p {
-    font-size: 2.5rem;
-  }
-
-  .contact .row {
-    flex-wrap: wrap;
-  }
-
-  .contact .row form {
-    padding-top: 0;
-  }
-
-  .modal-content {
-    flex-wrap: wrap;
-  }
-}
-
-/* Mobile Phone */
-@media (max-width: 450px) {
-  html {
-    font-size: 55%;
-  }
-
-  .navbar .navbar-nav a#login-link,
-  .navbar .navbar-nav a#logout-link {
-    padding: 0.3rem 0.8rem;
-    font-size: 1.8rem;
-  }
-
-  .login-modal-content {
-    padding: 1.5rem;
-    max-width: 90%;
-  }
-
-  .login-modal-content h2 {
-    font-size: 2.2rem;
-    margin-bottom: 2rem;
-  }
-
-  .login-modal-content .input-group {
-    padding: 0.8rem;
-    margin-bottom: 1.5rem;
-  }
-
-  .login-modal-content .input-group i {
-    font-size: 1.5rem;
-  }
-
-  .login-modal-content .input-group input {
-    font-size: 1.4rem;
-  }
-
-  .login-modal-content .btn {
-    padding: 1.2rem;
-    font-size: 1.6rem;
-    margin-top: 1.5rem;
-  }
-
-  .login-error {
-    font-size: 1.2rem;
-    padding: 0.8rem;
   }
 }

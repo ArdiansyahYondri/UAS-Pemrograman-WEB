@@ -2,7 +2,6 @@
 <html lang="en">
   <head>
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>.ARDstudio - Wujudkan Imajinasi Visualmu.</title>
 
     <!-- Fonts -->
@@ -32,7 +31,7 @@
       </div>
 
       <div class="navbar-extra">
-        <a href="admin.html">Akses Admin</a>
+        <a href="admin.php">Akses Admin</a>
         <a href="#" id="hamburger-menu"><i data-feather="menu"></i></a>
       </div>
     </nav>
@@ -81,107 +80,38 @@
     <section id="katalog" class="katalog">
       <h2><span>Katalog</span> Gear</h2>
       <p>
-        Jelajahi koleksi gear fotografi dan videografi profesional kami. Sewa
-        peralatan berkualitas dengan harga bersahabat untuk mewujudkan imajinasi
-        visual Anda.
+        <center>
+          Jelajahi koleksi gear fotografi dan videografi profesional kami. Sewa
+          peralatan berkualitas dengan harga bersahabat untuk mewujudkan
+          imajinasi visual Anda.
+        </center>
       </p>
 
       <div class="katalog-content">
-        <!-- Gear items will be added here -->
-        <div class="gear-grid">
-          <!-- Example gear item -->
-          <div class="gear-item">
-            <img src="../img/gear1.jpg" alt="Kamera DSLR Canon EOS R5" />
-            <h3>Canon EOS R5</h3>
-            <p><strong>Merk:</strong> Canon</p>
-            <p><strong>Tipe:</strong> Kamera Mirrorless</p>
-            <p><strong>Jenis:</strong> Fotografi & Videografi</p>
-            <p>
-              <strong>Status:</strong> <span class="status ready">Ready</span>
-            </p>
-            <div class="harga">
-              <p><strong>Harga Sewa:</strong></p>
-              <ul>
-                <li>4 Jam: Rp 150.000</li>
-                <li>6 Jam: Rp 200.000</li>
-                <li>12 Jam: Rp 350.000</li>
-                <li>24 Jam: Rp 500.000</li>
-              </ul>
-            </div>
-          </div>
-          <!-- Add more gear items as needed -->
-        </div>
+        <table class="gear-table">
+          <thead>
+            <tr>
+              <th>Nama Gear</th>
+              <th>Merk</th>
+              <th>Sewa 4 Jam</th>
+              <th>Sewa 6 Jam</th>
+              <th>Sewa 12 Jam</th>
+              <th>Sewa 24 Jam</th>
+              <th>Jaminan</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <?php include '../php/populate_katalog.php'; ?>
+          </tbody>
+        </table>
       </div>
     </section>
     <!-- Katalog Gear Section end -->
-
-    <!-- Assessment Modal start -->
-    <div id="assessment-modal" class="modal">
-      <div class="modal-content">
-        <span class="close-icon">&times;</span>
-        <h2>Assessment Stres Akademik</h2>
-        <form id="assessment-form">
-          <div class="form-group">
-            <label for="nama-lengkap">Nama Lengkap:</label>
-            <input type="text" id="nama-lengkap" name="nama-lengkap" required />
-          </div>
-          <div class="form-group">
-            <label for="semester">Semester:</label>
-            <input
-              type="number"
-              id="semester"
-              name="semester"
-              min="1"
-              max="14"
-              required
-            />
-          </div>
-          <div id="gejala-list">
-            <!-- Gejala akan dimuat secara dinamis -->
-          </div>
-          <button type="submit" class="btn">Hitung Tingkat Stres</button>
-        </form>
-      </div>
-    </div>
-    <!-- Assessment Modal end -->
-
-    <!-- Result Modal start -->
-    <div id="result-modal" class="modal">
-      <div class="modal-content">
-        <span class="close-icon">&times;</span>
-        <div id="assessment-result">
-          <!-- Hasil akan ditampilkan di sini -->
-        </div>
-      </div>
-    </div>
-    <!-- Result Modal end -->
-
-    <!-- Footer start -->
-    <footer>
-      <div class="socials">
-        <a href="#"><i data-feather="instagram"></i></a>
-        <a href="#"><i data-feather="twitter"></i></a>
-        <a href="#"><i data-feather="facebook"></i></a>
-      </div>
-
-      <div class="links">
-        <a href="#home">Home</a>
-        <a href="#about">Tentang Kami</a>
-        <a href="#katalog">Katalog Gear</a>
-      </div>
-
-      <div class="credit">
-        <p>Created by <a href="">ardiansyahyondri</a>. | &copy; 2025.</p>
-      </div>
-    </footer>
-    <!-- Footer end -->
 
     <!-- Feather Icons -->
     <script>
       feather.replace();
     </script>
-
-    <!-- My Javascript -->
-    <!-- <script src="js/script.js"></script> -->
   </body>
 </html>
